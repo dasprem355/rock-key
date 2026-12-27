@@ -5,4 +5,5 @@ resource "aws_instance" "jenkins_ec2" {
   tags = {
     Name = "jenkins-created-ec2"
   }
+  
 }
