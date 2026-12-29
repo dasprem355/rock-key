@@ -1,7 +1,7 @@
 pipeline {
 agent any
-triggeras {
-    cron ('25 19 * * *')
+triggers {
+    cron ('30 19 * * *')
 }
 options {
 // Prevent two Terraform runs from modifying the same infrastructure simultaneously.
